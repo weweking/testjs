@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library</title>
+  </head>
+  <body>
+    <h1>Library</h1>
+
+    <form id="add-form">
+      <input id="title-input" placeholder="Title"/>
+      <input id="author-input" placeholder="Author" />
+      <button type="submit">Add book</button>
+    </form>
+
+    <br />
+
+    <div>
+      <input id="search-input" placeholder="Search title" />
+      <button id="search-btn">Search</button>
+      <div id="search-result"></div>
+    </div>
+
+    <br />
+
+    <div>
+      <button id="filter-all-btn">All books</button>
+      <button id="filter-available-btn">Available books</button>
+      <button id="stats-btn">Stats by author</button>
+    </div>
+
+    <div id="stats-output"></div>
+
+    <ul id="books-list"></ul>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
